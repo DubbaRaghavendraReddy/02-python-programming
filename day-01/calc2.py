@@ -1,0 +1,5 @@
+num1 = int(input("Enter number 1: "))
+num2 = int(input("Enter number 2: "))
+print(f"The sum is {num1 + num2}")
+print(f"The difference is {num1 - num2}")
+print(f"The product is {num1 * num2}")

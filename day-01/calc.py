@@ -1,0 +1,5 @@
+num1 = float(input("Enter number 1:"))
+num2 = float(input("Enter number 2:"))
+print(f"the sum is {num1+num2}")
+print(f"the difference is {num1*num2}")
+print(f"the product is {num1-num2}")
